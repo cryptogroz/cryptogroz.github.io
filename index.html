@@ -78,7 +78,8 @@
     <div class="logo">Omega<span>Vital</span></div>
     <div class="nav-links">
       <a href="#beneficios">Beneficios</a>
-      <a href="#blog">Blog</a>
+      <a href="/blog.html">Blog</a>
+      <a href="#test">Test</a>
       <a href="#contacto">Contacto</a>
       <a href="https://www.zinzino.com/2020950121" class="nav-cta">Tienda Zinzino</a>
     </div>
@@ -120,6 +121,48 @@
   </div>
 </section>
 
+<section class="sec leadmagnet" id="test" style="background:linear-gradient(160deg,var(--verde-cl) 0%,var(--verde-cl) 45%,var(--azul-cl) 100%);">
+  <div class="wrap lead-in">
+    <div class="lead-txt">
+      <h2>Descubre tu nivel de <span>Omega-3</span> en 2 minutos</h2>
+      <p>Con el <strong>BalanceTest</strong>, una sencilla gota de sangre capilar, medimos <strong>6 marcadores</strong> de tu perfil: Omega-3, Omega-6, índice Omega-3 y más. El objetivo es alcanzar un índice <strong>≥ 8%</strong>, el nivel óptimo que casi nadie consigue con la dieta actual.</p>
+      <ul class="lead-pts">
+        <li>💧 Una gota de sangre capilar, sin dolor</li>
+        <li>📊 6 marcadores de tu perfil graso</li>
+        <li>🎯 Objetivo: índice Omega-3 ≥ 8%</li>
+      </ul>
+      <p class="lead-note">Déjame tu nombre y tu email y te contacto para hacerte el test sin compromiso.</p>
+    </div>
+    <form class="lead-form" action="https://t.me/SoySanaBot?start=omegavital" method="get" target="_blank">
+      <h3>Quiero descubrir mi nivel</h3>
+      <label><span>Tu nombre</span><input type="text" name="nombre" placeholder="Nombre y apellido" required></label>
+      <label><span>Tu email</span><input type="email" name="email" placeholder="tucorreo@ejemplo.com" required></label>
+      <button class="btn btn-lg" type="submit">Quiero mi test</button>
+      <p class="lead-priv">🔒 Tus datos solo se usan para asesorarte. No los compartimos ni los vendemos a nadie.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+  .lead-in{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;}
+  .lead-txt h2{font-size:38px;line-height:1.15;font-weight:900;color:var(--verde-os);margin-bottom:16px;}
+  .lead-txt h2 span{color:var(--verde);}
+  .lead-txt>p{color:var(--gris);font-size:17px;line-height:1.7;max-width:540px;}
+  .lead-txt .lead-note{color:var(--tinta);font-weight:600;font-size:15px;margin-top:18px;}
+  .lead-pts{list-style:none;margin:18px 0 0;padding:0;}
+  .lead-pts li{font-size:16px;color:var(--tinta);padding:7px 0 7px 34px;position:relative;}
+  .lead-pts li:before{content:"";position:absolute;left:2px;top:13px;width:16px;height:16px;background:var(--verde);border-radius:50%;}
+  .lead-form{background:#fff;border-radius:22px;padding:30px;box-shadow:0 20px 55px rgba(7,91,69,.16);border:1px solid #e2f0ea;}
+  .lead-form h3{font-size:21px;font-weight:800;color:var(--verde-os);margin-bottom:18px;}
+  .lead-form label{display:block;margin-bottom:16px;}
+  .lead-form label span{display:block;font-size:13px;font-weight:700;color:var(--tinta);margin-bottom:6px;}
+  .lead-form input{width:100%;padding:13px 16px;border:1px solid #cfe0e6;border-radius:12px;font-size:16px;font-family:inherit;color:var(--tinta);background:#f7fbf9;transition:border .2s,background .2s;}
+  .lead-form input:focus{outline:none;border-color:var(--verde);background:#fff;}
+  .lead-form .btn-lg{width:100%;text-align:center;border:none;cursor:pointer;font-family:inherit;margin-top:4px;}
+  .lead-priv{font-size:12.5px;color:var(--gris);line-height:1.5;margin-top:16px;text-align:center;}
+  @media(max-width:800px){.lead-in{grid-template-columns:1fr;}.lead-txt h2{font-size:30px;}}
+</style>
+
 <section class="cta-band">
   <div class="wrap">
     <h2>¿Cuál es tu nivel de Omega-3?</h2>
@@ -133,30 +176,30 @@
     <h2>Blog de <span>salud</span></h2>
     <p>Artículos sencillos sobre Omega-3, nutrición y hábitos — pensados para ayudarte a decidir mejor.</p>
     <div class="blog-list">
-      <div class="post">
+      <a href="/blog.html" class="post">
         <div class="ph">💧</div>
         <div class="b">
-          <span class="tag">Próximamente</span>
+          <span class="tag">Leer</span>
           <h4>¿Qué es el Omega-3 y por qué casi nadie llega al nivel óptimo?</h4>
           <p>La guía para entender esta grasa esencial sin tecnicismos.</p>
         </div>
-      </div>
-      <div class="post">
+      </a>
+      <a href="/blog.html" class="post">
         <div class="ph">📊</div>
         <div class="b">
-          <span class="tag">Próximamente</span>
-          <h4>El test que mide tu Omega-3: por qué medir antes de suplementar</h4>
+          <span class="tag">Leer</span>
+          <h4>El test que mide tu Omega-3: medir antes de suplementar</h4>
           <p>Por qué adivinar no funciona y el dato lo cambia todo.</p>
         </div>
-      </div>
-      <div class="post">
+      </a>
+      <a href="/blog.html" class="post">
         <div class="ph">🔥</div>
         <div class="b">
-          <span class="tag">Próximamente</span>
+          <span class="tag">Leer</span>
           <h4>La inflamación silenciosa: el enemigo que no duele</h4>
           <p>Cómo reconocerla y qué puedes hacer desde hoy.</p>
         </div>
-      </div>
+      </a>
     </div>
   </div>
 </section>
