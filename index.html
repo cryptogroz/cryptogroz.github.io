@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OmegaVital · Salud y Nutrición de verdad — Distribuidor Zinzino</title>
+<meta name="description" content="Descubre y mejora tu nivel de Omega-3 con suplementos de base científica. Salud, nutrición y bienestar real, sin humo. Distribuidor Zinzino.">
+<style>
+  :root{
+    --verde:#0f9d72; --verde-os:#075b45; --verde-cl:#e8f7ef;
+    --azul-cl:#cfe8f7; --tinta:#0a3d2e; --gris:#5a6b64; --blanco:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--tinta);line-height:1.6;background:var(--blanco);}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px;}
+  /* NAV */
+  nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e5eef0;z-index:50;}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1080px;margin:0 auto;}
+  .logo{font-weight:800;font-size:22px;color:var(--verde-os);}
+  .logo span{color:var(--verde);}
+  .nav-links{display:flex;gap:26px;align-items:center;}
+  .nav-links a{text-decoration:none;color:var(--tinta);font-weight:600;font-size:15px;}
+  .nav-cta{background:var(--verde);color:#fff!important;padding:10px 18px;border-radius:999px;font-weight:700;}
+  /* HERO */
+  .hero{background:linear-gradient(160deg,var(--verde-cl) 0%,var(--verde-cl) 40%,var(--blanco) 100%);padding:80px 0 90px;}
+  .hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;}
+  .hero h1{font-size:48px;line-height:1.12;font-weight:900;color:var(--verde-os);margin-bottom:22px;}
+  .hero h1 .sub{display:block;font-size:24px;font-weight:600;color:var(--verde);margin-top:10px;}
+  .hero p{font-size:18px;color:var(--gris);max-width:520px;margin-bottom:30px;}
+  .btn{display:inline-block;background:var(--verde);color:#fff;padding:15px 30px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;box-shadow:0 6px 22px rgba(15,157,114,.35);}
+  .btn2{background:var(--verde-os);}
+  .hero-img{background:radial-gradient(circle,#fff 0%,#e8f7ef 60%,#cfe8f7 100%);border-radius:28px;padding:50px;text-align:center;box-shadow:0 20px 60px rgba(7,91,69,.12);}
+  .drop{font-size:130px;line-height:1;}
+  .hero-img .txt{font-size:20px;font-weight:700;color:var(--verde-os);margin-top:18px;}
+  .hero-img .sub{color:var(--gris);font-size:15px;}
+  /* SEÑALES */
+  .senales{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:60px 0;}
+  .sen{background:var(--verde-cl);border-radius:18px;padding:26px;text-align:center;}
+  .sen .ic{font-size:40px;}
+  .sen h3{color:var(--verde-os);font-size:18px;margin:12px 0 8px;}
+  .sen p{color:var(--gris);font-size:14px;}
+  /* SECCION GENERAL */
+  .sec{padding:64px 0;}
+  .sec h2{font-size:34px;font-weight:800;color:var(--verde-os);margin-bottom:14px;}
+  .sec h2 span{color:var(--verde);}
+  .sec>p{max-width:700px;color:var(--gris);font-size:17px;margin-bottom:30px;}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px;}
+  .card{background:#f6fbf9;border:1px solid #e2f0ea;border-radius:16px;padding:24px;}
+  .card h4{color:var(--verde-os);font-size:18px;margin-bottom:10px;}
+  .card p{color:var(--gris);font-size:15px;}
+  /* CTA */
+  .cta-band{background:var(--verde-os);color:#fff;padding:60px 0;text-align:center;}
+  .cta-band h2{font-size:32px;font-weight:800;margin-bottom:14px;}
+  .cta-band p{font-size:17px;opacity:.9;margin-bottom:26px;}
+  .cta-band .btn{background:#fff;color:var(--verde-os);box-shadow:none;}
+  /* BLOG PREVIEW */
+  .blog-list{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .post{background:#fff;border:1px solid #e5eef0;border-radius:16px;overflow:hidden;}
+  .post .ph{height:140px;background:linear-gradient(135deg,var(--verde-cl),var(--verde));display:flex;align-items:center;justify-content:center;font-size:52px;}
+  .post .b{padding:20px;}
+  .post h4{color:var(--verde-os);font-size:17px;margin-bottom:8px;}
+  .post p{color:var(--gris);font-size:14px;}
+  .tag{display:inline-block;background:var(--verde-cl);color:var(--verde-os);font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:10px;}
+  /* CONTACTO */
+  .contact{background:var(--verde-cl);padding:60px 0;text-align:center;}
+  .contact h2{color:var(--verde-os);font-size:28px;margin-bottom:8px;}
+  .contact p{color:var(--gris);margin-bottom:20px;}
+  .social a{display:inline-flex;align-items:center;gap:8px;margin:0 8px;text-decoration:none;color:var(--verde-os);font-weight:700;font-size:15px;}
+  footer{background:var(--verde-os);color:#cdee e3;color:#e2f5ec;padding:30px 0;text-align:center;font-size:14px;}
+  @media(max-width:800px){.hero-in{grid-template-columns:1fr}.senales{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.blog-list{grid-template-columns:1fr}.hero h1{font-size:34px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="logo">Omega<span>Vital</span></div>
+    <div class="nav-links">
+      <a href="#beneficios">Beneficios</a>
+      <a href="#blog">Blog</a>
+      <a href="#contacto">Contacto</a>
+      <a href="https://www.zinzino.com/2020950121" class="nav-cta">Tienda Zinzino</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <h1>Tu salud se mide,<br>no se adivina.<span class="sub">Omega-3 de base científica, de distribuidor para ti.</span></h1>
+      <p>Soy distribuidor de Zinzino y te ayudo a medir y mejorar tu nivel de Omega-3. Salud, nutrición y bienestar real — sin humo, con datos y evidencia.</p>
+      <a class="btn" href="https://www.zinzino.com/2020950121">Descubre tu nivel →</a>
+    </div>
+    <div class="hero-img">
+      <div class="drop">💧</div>
+      <div class="txt">Nivel de Omega-3 óptimo</div>
+      <div class="sub">Medido · No adivinado</div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap senales">
+  <div class="sen"><div class="ic">🔬</div><h3>Base científica</h3><p>Suplementos respaldados por evidencia real, no milagros.</p></div>
+  <div class="sen"><div class="ic">📊</div><h3>Mide tu nivel</h3><p>Descubre si estás en óptimo antes de suplementar.</p></div>
+  <div class="sen"><div class="ic">🌿</div><h3>Bienestar real</h3><p>Corazón, cerebro e inflamación — desde dentro.</p></div>
+</div>
+
+<section class="sec" id="beneficios">
+  <div class="wrap">
+    <h2>¿Por qué <span>Omega-3</span>?</h2>
+    <p>Casi nadie en Europa llega al nivel óptimo de Omega-3. La dieta moderna es baja en esta grasa esencial, clave para el corazón, el cerebro y la inflamación.</p>
+    <div class="grid2">
+      <div class="card"><h4>❤️ Corazón y circulación</h4><p>El Omega-3 contribuye a mantener la tensión y los triglicéridos en rangos saludables.</p></div>
+      <div class="card"><h4>🧠 Cerebro y memoria</h4><p>Es un componente esencial del cerebro. Su déficit se asocia a peor función cognitiva.</p></div>
+      <div class="card"><h4>🔥 Inflamación</h4><p>Ayuda a modular la inflamación silenciosa, la que no duele y se acumula.</p></div>
+      <div class="card"><h4>🧪 Mide primero</h4><p>El primer paso correcto: medir tu nivel real con el test, y luego suplementar lo que falta.</p></div>
+    </div>
+    <p style="margin-top:26px"><a class="btn" href="https://www.zinzino.com/2020950121">Ir a la tienda Zinzino →</a></p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>¿Cuál es tu nivel de Omega-3?</h2>
+    <p>Descúbrelo de forma sencilla y empieza a cuidarte con datos, no con promesas.</p>
+    <a class="btn" href="https://www.zinzino.com/2020950121">Haz tu pedido →</a>
+  </div>
+</section>
+
+<section class="sec" id="blog">
+  <div class="wrap">
+    <h2>Blog de <span>salud</span></h2>
+    <p>Artículos sencillos sobre Omega-3, nutrición y hábitos — pensados para ayudarte a decidir mejor.</p>
+    <div class="blog-list">
+      <div class="post">
+        <div class="ph">💧</div>
+        <div class="b">
+          <span class="tag">Próximamente</span>
+          <h4>¿Qué es el Omega-3 y por qué casi nadie llega al nivel óptimo?</h4>
+          <p>La guía para entender esta grasa esencial sin tecnicismos.</p>
+        </div>
+      </div>
+      <div class="post">
+        <div class="ph">📊</div>
+        <div class="b">
+          <span class="tag">Próximamente</span>
+          <h4>El test que mide tu Omega-3: por qué medir antes de suplementar</h4>
+          <p>Por qué adivinar no funciona y el dato lo cambia todo.</p>
+        </div>
+      </div>
+      <div class="post">
+        <div class="ph">🔥</div>
+        <div class="b">
+          <span class="tag">Próximamente</span>
+          <h4>La inflamación silenciosa: el enemigo que no duele</h4>
+          <p>Cómo reconocerla y qué puedes hacer desde hoy.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <h2>Hablemos</h2>
+    <p>¿Preguntas, dudas o quieres tu estudio de Omega-3? Escríbeme.</p>
+    <div class="social">
+      <a href="https://www.instagram.com/grozdansimeonovsimeono">📸 Instagram</a>
+      <a href="https://www.zinzino.com/2020950121">🛒 Tienda Zinzino</a>
+    </div>
+  </div>
+</section>
+
+<footer>OmegaVital · © 2026 · Distribuidor Zinzino · Salud y nutrición basadas en datos</footer>
+
+</body>
+</html>
